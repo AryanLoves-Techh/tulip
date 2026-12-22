@@ -1,0 +1,14 @@
+{
+  "name": "tulip",
+  "version": "1.0.0",
+  "private": true,
+  "packageManager": "pnpm@9.0.0",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types"
+  },
+  "devDependencies": {
+    "turbo": "^2"
+  }
+}
